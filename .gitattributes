@@ -1,2 +1,2 @@
-reports/** linguist-vendored=true linguist-detectable=false
-*.html linguist-detectable=false
+reports/* linguist-vendored
+*.html linguist-vendored
