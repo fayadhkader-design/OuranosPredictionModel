@@ -1,1 +1,2 @@
-reports/** linguist-generated=true
+reports/** linguist-vendored=true linguist-detectable=false
+*.html linguist-detectable=false
